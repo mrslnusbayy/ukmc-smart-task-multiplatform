@@ -1,0 +1,4 @@
+kind: wasmer.io/App.v0
+name: ukmc-smart-task-web
+owner: marselinusbayu145
+package: .

@@ -1,0 +1,12 @@
+kind: wasmer.io/App.v0
+name: ukmc-smart-task-api
+owner: "<GANTI_DENGAN_NAMESPACE_WASMER>"
+package: .
+capabilities:
+  database:
+    engine: mysql
+locality:
+  regions:
+    - fr-roub1
+scaling:
+  mode: single_concurrency

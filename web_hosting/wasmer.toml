@@ -1,0 +1,18 @@
+[package]
+entrypoint = "serve"
+private = true
+
+[dependencies]
+"wasmer/static-web-server" = "=2.44.0"
+
+[fs]
+"/public" = "public"
+"/settings" = "settings"
+
+[[command]]
+name = "serve"
+module = "wasmer/static-web-server:webserver"
+runner = "wasi"
+
+[command.annotations.wasi]
+main-args = ["-w", "/settings/config.toml"]

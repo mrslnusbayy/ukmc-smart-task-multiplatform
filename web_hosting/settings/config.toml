@@ -1,0 +1,12 @@
+[general]
+host = "127.0.0.1"
+port = 8080
+root = "/public"
+directory-listing = false
+cache-control-headers = false
+
+[[advanced.headers]]
+source = "**"
+[advanced.headers.headers]
+Cache-Control = "no-cache"
+X-Content-Type-Options = "nosniff"
